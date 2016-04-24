@@ -1,2 +1,1 @@
-Welcome to the Triangle wiki!
 Foi criada a classe Triangle a partir da superclasse Shape, a fim de que se pudesse calcular a área do triângulo. No caso, a base do triãngulo recebeu valor igual a 3 e a altura também igual a 3.
